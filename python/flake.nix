@@ -2,7 +2,7 @@
   description = "Python dev shell template with libraries for numpy and matplotlib. Packages managed by uv.";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05"; # Adjust nixpkgs as desired, either to a different version or nixpkgs-unstable.
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11"; # Adjust nixpkgs as desired, either to a different version or nixpkgs-unstable.
   };
 
   outputs =
