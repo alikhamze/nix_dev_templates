@@ -27,11 +27,11 @@
           # The python interpreter uv will use. Pinned here so the flake determines
           # the Python version. Choose between the cachix generic build and 
           # the optimized build.
-          #python = pkgs.python314;
-          python = pkgs.python314.override {
-            enableOptimizations = true;
-            enableLTO = true;
-          };
+          python = pkgs.python314;
+          #python = pkgs.python314.override {
+          #  enableOptimizations = true;
+          #  enableLTO = true;
+          #};
 
           # Shared libraries that PyPI wheels expect to find on a normal
           # FHS distro. Their bundled .so files are not patched by Nix, so
