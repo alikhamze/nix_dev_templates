@@ -6,9 +6,9 @@ My nix flake templates for development environments on systems with the nix pack
 
 Implemented:
 - python
+- nodejs
 
 Planned:
-- nodejs
 - ?
 
 ## Usage
