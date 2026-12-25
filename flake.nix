@@ -18,6 +18,19 @@
         '';
       };
 
+      node = {
+        path = ./node;
+        description = "Node project template.";
+        welcomeText = ''
+          # Getting started
+          - Run `git init`
+          - Commit the flake, .gitignore, .envrc, and package.json.
+          - Run `nix flake update` to make the flake lockfile and commit it.
+          - Enable `nix-direnv` with `direnv allow`
+          - Add packages with `npm install <package name>`
+        '';
+      };
+
     };
 
     defaultTemplate = self.templates.python;
