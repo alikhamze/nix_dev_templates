@@ -75,6 +75,11 @@
               # Disabled - Ignored unless programs.nix-ld is enabled; harmless otherwise.
               # NIX_LD_LIBRARY_PATH = libPath;
             };
+            #// lib.optionalAttrs pkgs.stdenv.hostPlatform.isDarwin {
+            #  # PyPI wheels such as torchcodec only look for FFmpeg in Homebrew's prefix.
+            #  # The last two paths are the macOS defaults, which setting this replaces.
+            #  DYLD_FALLBACK_LIBRARY_PATH = "${lib.makeLibraryPath [ ffmpeg ]}:/usr/local/lib:/usr/lib";
+            #};
 
             shellHook = ''
               if [ ! -f pyproject.toml ]; then
