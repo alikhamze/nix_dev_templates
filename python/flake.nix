@@ -70,7 +70,7 @@
               # Keep the venv inside the project directory.
               UV_PROJECT_ENVIRONMENT = ".venv";
             }
-            // lib.optionalAttrs pkgs.stdenv.isLinux {
+            // lib.optionalAttrs pkgs.stdenv.hostPlatform.isLinux {
               LD_LIBRARY_PATH = libPath;
               # Disabled - Ignored unless programs.nix-ld is enabled; harmless otherwise.
               # NIX_LD_LIBRARY_PATH = libPath;
